@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": 1796692510538,
+  "updatedAt": 1796771140691,
   "contributionYears": {
     "2018": {
       "year": "2018",
@@ -10672,7 +10672,7 @@
       "year": "2025",
       "from": "2025-01-01T00:00:00.000Z",
       "to": "2026-01-01T00:00:00.000Z",
-      "fetchedAt": 1796692500113,
+      "fetchedAt": 1796771127678,
       "immutable": false,
       "data": {
         "totalCommitContributions": 574,
@@ -12539,7 +12539,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDONd8R3Q",
@@ -12587,7 +12587,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDOQE2BWw",
@@ -12639,7 +12639,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDOOyXo0A",
@@ -12687,7 +12687,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDOQfbmwQ",
@@ -12722,7 +12722,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDOQg-NeQ",
@@ -12764,7 +12764,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDOLD_phQ",
@@ -12816,7 +12816,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDOLyVe5w",
@@ -12858,7 +12858,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         },
         {
           "id": "R_kgDOMiQ7SQ",
@@ -12893,25 +12893,25 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692500113
+          "metadataFetchedAt": 1796771127678
         }
       ]
     },
     "2026": {
       "year": "2026",
       "from": "2026-01-01T00:00:00.000Z",
-      "to": "2026-12-08T01:14:59.463Z",
-      "fetchedAt": 1796692501551,
+      "to": "2026-12-08T23:05:26.860Z",
+      "fetchedAt": 1796771128833,
       "immutable": false,
       "data": {
-        "totalCommitContributions": 579,
+        "totalCommitContributions": 580,
         "restrictedContributionsCount": 1697,
         "totalIssueContributions": 9,
         "totalRepositoryContributions": 5,
         "totalPullRequestContributions": 10,
         "totalPullRequestReviewContributions": 2,
         "contributionCalendar": {
-          "totalContributions": 2303,
+          "totalContributions": 2304,
           "weeks": [
             {
               "contributionDays": [
@@ -14476,7 +14476,7 @@
                   "date": "2026-12-07"
                 },
                 {
-                  "contributionCount": 0,
+                  "contributionCount": 1,
                   "date": "2026-12-08"
                 }
               ]
@@ -14610,7 +14610,7 @@
           "nameWithOwner": "Serkyo/stats",
           "owner": "Serkyo",
           "counts": {
-            "commits": 325,
+            "commits": 326,
             "issues": 0,
             "pullRequests": 0,
             "pullRequestReviews": 0,
@@ -14708,7 +14708,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOVkBHTA",
@@ -14768,7 +14768,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOUdTiqQ",
@@ -14803,7 +14803,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOQE2BWw",
@@ -14855,7 +14855,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOOyXo0A",
@@ -14903,7 +14903,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOQ6dTZg",
@@ -14920,8 +14920,8 @@
           "viewerPermission": "ADMIN",
           "createdAt": "2026-01-15T14:57:54Z",
           "updatedAt": "2026-11-12T05:50:45Z",
-          "pushedAt": "2026-12-07T06:19:09Z",
-          "defaultBranchOid": "2ec74540b954f7966e81ba2b161d8b30118e7fb5",
+          "pushedAt": "2026-12-08T09:54:50Z",
+          "defaultBranchOid": "6211bf1c4caeb6064a139b5a8569215d8b59e041",
           "stars": 0,
           "forks": 0,
           "primaryLanguage": null,
@@ -14938,7 +14938,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOURIkxg",
@@ -15016,7 +15016,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOQ0EZIA",
@@ -15070,7 +15070,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOQfbmwQ",
@@ -15105,7 +15105,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOQg-NeQ",
@@ -15147,7 +15147,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOQ6cmwQ",
@@ -15164,8 +15164,8 @@
           "viewerPermission": "ADMIN",
           "createdAt": "2026-01-15T14:41:12Z",
           "updatedAt": "2026-11-11T19:14:38Z",
-          "pushedAt": "2026-12-06T19:51:58Z",
-          "defaultBranchOid": "92bb3557bfb33bc220f85ae714e8fe84f5445ad9",
+          "pushedAt": "2026-12-08T01:15:12Z",
+          "defaultBranchOid": "5b50aa9620826fef36362818b0a1bccf68d9508b",
           "stars": 0,
           "forks": 0,
           "primaryLanguage": null,
@@ -15182,7 +15182,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOP-Z6Pw",
@@ -15217,7 +15217,7 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         },
         {
           "id": "R_kgDOUQj3aw",
@@ -15225,7 +15225,7 @@
           "nameWithOwner": "Sitarse/Incipit",
           "owner": "Sitarse",
           "ownerType": "User",
-          "description": null,
+          "description": "Photos de cours, PDF de diapos et notes → cours rédigé (Markdown pour Obsidian, PDF), fiche, TP, flash cards et lecteur. Windows, macOS, Linux.",
           "url": "https://github.com/Sitarse/Incipit",
           "isArchived": false,
           "isFork": false,
@@ -15233,13 +15233,22 @@
           "visibility": "PUBLIC",
           "viewerPermission": "READ",
           "createdAt": "2026-09-06T22:05:35Z",
-          "updatedAt": "2026-11-18T16:30:03Z",
-          "pushedAt": "2026-11-26T16:39:52Z",
-          "defaultBranchOid": "46d37ec2965968e01636e4303edb440f01e8a417",
-          "stars": 3,
+          "updatedAt": "2026-12-08T14:35:36Z",
+          "pushedAt": "2026-12-08T14:45:28Z",
+          "defaultBranchOid": "cd7ecfab4b92984f4bd6538d8b0b6bd803822baf",
+          "stars": 4,
           "forks": 1,
           "primaryLanguage": "JavaScript",
-          "topics": [],
+          "topics": [
+            "ai",
+            "course-notes",
+            "education",
+            "electron",
+            "flashcards",
+            "french",
+            "markdown",
+            "obsidian"
+          ],
           "languages": [
             {
               "languageName": "JavaScript",
@@ -15295,14 +15304,14 @@
             "pullRequestReviews": 0,
             "repositoryCreations": 0
           },
-          "metadataFetchedAt": 1796692501551
+          "metadataFetchedAt": 1796771128833
         }
       ]
     }
   },
   "repositories": {
     "R_kgDOOJKUog": {
-      "fetchedAt": 1796692508393,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOOJKUog",
         "name": "Shiveron",
@@ -15371,11 +15380,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDONd8R3Q": {
-      "fetchedAt": 1796692508393,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDONd8R3Q",
         "name": "SculkSickness",
@@ -15423,11 +15432,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692500113
+        "metadataFetchedAt": 1796771127678
       }
     },
     "R_kgDOQE2BWw": {
-      "fetchedAt": 1796692508393,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOQE2BWw",
         "name": "Deicide",
@@ -15480,11 +15489,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOOyXo0A": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOOyXo0A",
         "name": "Deicide-Additions",
@@ -15533,11 +15542,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOQ6dTZg": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOQ6dTZg",
         "name": "github-stats-remotion",
@@ -15553,8 +15562,8 @@
         "viewerPermission": "ADMIN",
         "createdAt": "2026-01-15T14:57:54Z",
         "updatedAt": "2026-11-12T05:50:45Z",
-        "pushedAt": "2026-12-07T06:19:09Z",
-        "defaultBranchOid": "2ec74540b954f7966e81ba2b161d8b30118e7fb5",
+        "pushedAt": "2026-12-08T09:54:50Z",
+        "defaultBranchOid": "6211bf1c4caeb6064a139b5a8569215d8b59e041",
         "stars": 0,
         "forks": 0,
         "primaryLanguage": null,
@@ -15573,11 +15582,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOQ0EZIA": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOQ0EZIA",
         "name": "ProjetInfraIoT",
@@ -15632,11 +15641,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOQfbmwQ": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOQfbmwQ",
         "name": "Serkyo",
@@ -15672,11 +15681,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOQg-NeQ": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOQg-NeQ",
         "name": "SimplyCompat",
@@ -15719,11 +15728,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOQ6cmwQ": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOQ6cmwQ",
         "name": "stats",
@@ -15739,8 +15748,8 @@
         "viewerPermission": "ADMIN",
         "createdAt": "2026-01-15T14:41:12Z",
         "updatedAt": "2026-11-11T19:14:38Z",
-        "pushedAt": "2026-12-06T19:51:58Z",
-        "defaultBranchOid": "92bb3557bfb33bc220f85ae714e8fe84f5445ad9",
+        "pushedAt": "2026-12-08T01:15:12Z",
+        "defaultBranchOid": "5b50aa9620826fef36362818b0a1bccf68d9508b",
         "stars": 0,
         "forks": 0,
         "primaryLanguage": null,
@@ -15759,11 +15768,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOLD_phQ": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOLD_phQ",
         "name": "Epic-Seven-E7-Secret-Shop-Refresh",
@@ -15815,11 +15824,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692500113
+        "metadataFetchedAt": 1796771127678
       }
     },
     "R_kgDOLyVe5w": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOLyVe5w",
         "name": "MyNethersDelight",
@@ -15861,11 +15870,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692500113
+        "metadataFetchedAt": 1796771127678
       }
     },
     "R_kgDOMiQ7SQ": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOMiQ7SQ",
         "name": "crackers-wither-storm-plus",
@@ -15900,11 +15909,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692500113
+        "metadataFetchedAt": 1796771127678
       }
     },
     "R_kgDOLzGKkQ": {
-      "fetchedAt": 1796692508393,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOLzGKkQ",
         "name": "Projet-Transverse",
@@ -15950,7 +15959,7 @@
       }
     },
     "R_kgDOURIkxg": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOURIkxg",
         "name": "Incipit",
@@ -16029,18 +16038,18 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOUQj3aw": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOUQj3aw",
         "name": "Incipit",
         "nameWithOwner": "Sitarse/Incipit",
         "owner": "Sitarse",
         "ownerType": "User",
-        "description": null,
+        "description": "Photos de cours, PDF de diapos et notes → cours rédigé (Markdown pour Obsidian, PDF), fiche, TP, flash cards et lecteur. Windows, macOS, Linux.",
         "url": "https://github.com/Sitarse/Incipit",
         "isArchived": false,
         "isFork": false,
@@ -16048,13 +16057,22 @@
         "visibility": "PUBLIC",
         "viewerPermission": "READ",
         "createdAt": "2026-09-06T22:05:35Z",
-        "updatedAt": "2026-11-18T16:30:03Z",
-        "pushedAt": "2026-11-26T16:39:52Z",
-        "defaultBranchOid": "46d37ec2965968e01636e4303edb440f01e8a417",
-        "stars": 3,
+        "updatedAt": "2026-12-08T14:35:36Z",
+        "pushedAt": "2026-12-08T14:45:28Z",
+        "defaultBranchOid": "cd7ecfab4b92984f4bd6538d8b0b6bd803822baf",
+        "stars": 4,
         "forks": 1,
         "primaryLanguage": "JavaScript",
-        "topics": [],
+        "topics": [
+          "ai",
+          "course-notes",
+          "education",
+          "electron",
+          "flashcards",
+          "french",
+          "markdown",
+          "obsidian"
+        ],
         "languages": [
           {
             "languageName": "JavaScript",
@@ -16112,11 +16130,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOUdTiqQ": {
-      "fetchedAt": 1796692508393,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOUdTiqQ",
         "name": "cours-magistral-aaw",
@@ -16152,11 +16170,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOP-Z6Pw": {
-      "fetchedAt": 1796692508394,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOP-Z6Pw",
         "name": "cours-magistral-aaw",
@@ -16192,11 +16210,11 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     },
     "R_kgDOVkBHTA": {
-      "fetchedAt": 1796692508393,
+      "fetchedAt": 1796771137658,
       "repository": {
         "id": "R_kgDOVkBHTA",
         "name": "projet-aaw",
@@ -16258,7 +16276,7 @@
           "pullRequestReviews": 0,
           "repositoryCreations": 0
         },
-        "metadataFetchedAt": 1796692501551
+        "metadataFetchedAt": 1796771128833
       }
     }
   },
@@ -16274,17 +16292,17 @@
     "R_kgDOQ6dTZg": {
       "additions": 3,
       "deletions": 2,
-      "commits": 328,
-      "fetchedAt": 1796692510128,
-      "defaultBranchOid": "2ec74540b954f7966e81ba2b161d8b30118e7fb5",
+      "commits": 329,
+      "fetchedAt": 1796771139398,
+      "defaultBranchOid": "6211bf1c4caeb6064a139b5a8569215d8b59e041",
       "status": "fresh"
     },
     "R_kgDOQ6cmwQ": {
-      "additions": 131006,
-      "deletions": 56827,
-      "commits": 325,
-      "fetchedAt": 1796692508692,
-      "defaultBranchOid": "92bb3557bfb33bc220f85ae714e8fe84f5445ad9",
+      "additions": 131335,
+      "deletions": 57054,
+      "commits": 326,
+      "fetchedAt": 1796771139501,
+      "defaultBranchOid": "5b50aa9620826fef36362818b0a1bccf68d9508b",
       "status": "fresh"
     },
     "R_kgDOOyXo0A": {
@@ -16379,8 +16397,8 @@
       "additions": 829,
       "deletions": 528,
       "commits": 3,
-      "fetchedAt": 1795726515051,
-      "defaultBranchOid": "46d37ec2965968e01636e4303edb440f01e8a417",
+      "fetchedAt": 1796771140334,
+      "defaultBranchOid": "cd7ecfab4b92984f4bd6538d8b0b6bd803822baf",
       "status": "fresh"
     },
     "R_kgDOP-Z6Pw": {
@@ -17442,9 +17460,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692508655,
+      "fetchedAt": 1796771137929,
       "status": "fresh"
     },
     "R_kgDOQ6cmwQ": {
@@ -18480,9 +18503,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692508637,
+      "fetchedAt": 1796771137958,
       "status": "fresh"
     },
     "R_kgDOQ6dTZg": {
@@ -19518,9 +19546,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692508883,
+      "fetchedAt": 1796771138196,
       "status": "fresh"
     },
     "R_kgDOQE2BWw": {
@@ -20556,9 +20589,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692508855,
+      "fetchedAt": 1796771138173,
       "status": "fresh"
     },
     "R_kgDOQg-NeQ": {
@@ -21584,9 +21622,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692509072,
+      "fetchedAt": 1796771138399,
       "status": "fresh"
     },
     "R_kgDOQfbmwQ": {
@@ -22622,9 +22665,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692508907,
+      "fetchedAt": 1796771138412,
       "status": "fresh"
     },
     "R_kgDOOJKUog": {
@@ -23660,9 +23708,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692509327,
+      "fetchedAt": 1796771138914,
       "status": "fresh"
     },
     "R_kgDOQ0EZIA": {
@@ -24698,9 +24751,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692509401,
+      "fetchedAt": 1796771139357,
       "status": "fresh"
     },
     "R_kgDOLzGKkQ": {
@@ -25736,9 +25794,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692509521,
+      "fetchedAt": 1796771139602,
       "status": "fresh"
     },
     "R_kgDOURIkxg": {
@@ -26264,9 +26327,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692509204,
+      "fetchedAt": 1796771138642,
       "status": "fresh"
     },
     "R_kgDOUdTiqQ": {
@@ -26747,9 +26815,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692509104,
+      "fetchedAt": 1796771138662,
       "status": "fresh"
     },
     "R_kgDOVkBHTA": {
@@ -26925,9 +26998,14 @@
           "timestamp": "2026-12-06T00:00:00Z",
           "count": 0,
           "uniques": 0
+        },
+        {
+          "timestamp": "2026-12-07T00:00:00Z",
+          "count": 0,
+          "uniques": 0
         }
       ],
-      "fetchedAt": 1796692509308,
+      "fetchedAt": 1796771139152,
       "status": "fresh"
     }
   },
@@ -26938,23 +27016,23 @@
       "contributors:R_kgDOQ6dTZg:820126b2e441d325a6a5313acae0a6a3ac28db3b": 1780068148584,
       "contributors:R_kgDOQ6cmwQ:dad15064948e0f8776151e0f130e765882b264ad": 1780068148586,
       "contributors:R_kgDOOyXo0A:baf71099c96a96b2474da3990d9a1415d7a7cf99": 1780670791747,
-      "traffic:R_kgDOOyXo0A": 1796692508655,
-      "traffic:R_kgDOQ6cmwQ": 1796692508637,
-      "traffic:R_kgDOQ6dTZg": 1796692508883,
-      "traffic:R_kgDOQE2BWw": 1796692508855,
-      "traffic:R_kgDOQg-NeQ": 1796692509072,
-      "traffic:R_kgDOQfbmwQ": 1796692508907,
+      "traffic:R_kgDOOyXo0A": 1796771137929,
+      "traffic:R_kgDOQ6cmwQ": 1796771137958,
+      "traffic:R_kgDOQ6dTZg": 1796771138196,
+      "traffic:R_kgDOQE2BWw": 1796771138173,
+      "traffic:R_kgDOQg-NeQ": 1796771138399,
+      "traffic:R_kgDOQfbmwQ": 1796771138412,
       "contributors:R_kgDOQfbmwQ:147abd8ba08939dfa8054060aa7c25b06872dedd": 1780670792199,
       "contributors:R_kgDOQg-NeQ:b912fd8cda823107684a27910c07fdcb447ea091": 1780670792092,
-      "traffic:R_kgDOOJKUog": 1796692509327,
+      "traffic:R_kgDOOJKUog": 1796771138914,
       "contributors:R_kgDOLyVe5w:5de778d35e95f5f970a9d0c5216e1782896e0482": 1780670793388,
       "contributors:R_kgDOLD_phQ:49313d14b24f1b8efbeb49f9a6b2126f9bbd0849": 1780670792870,
       "contributors:R_kgDOMiQ7SQ:47f492b9302c67091ebd185d8854d370f0f09e35": 1780670793371,
       "contributors:R_kgDOQ0EZIA:8713c114e730f47f67f5b1ea90c9d9ff8e39de32": 1780670795114,
       "contributors:R_kgDOOJKUog:a52482c59df9f566e4786d3217f9d6d54d499fad": 1780670793008,
-      "traffic:R_kgDOQ0EZIA": 1796692509401,
+      "traffic:R_kgDOQ0EZIA": 1796771139357,
       "contributors:R_kgDONd8R3Q:cb2e6e3dd3bef7ec7a9a09ce30aa8d579f1948bc": 1780670793379,
-      "traffic:R_kgDOLzGKkQ": 1796692509521,
+      "traffic:R_kgDOLzGKkQ": 1796771139602,
       "contributors:R_kgDOLzGKkQ:ed724dfa2c19373369c5affbd5cbe5fa62f84684": 1780670793732,
       "contributors:R_kgDOQ6cmwQ:4a195d00f7403736ca9b16bf9d1e3a968bd1920a": 1780147517952,
       "contributors:R_kgDOQ6dTZg:5cf0c8dc30005b98643c6ee407f829b83089e65a": 1780147518002,
@@ -27158,7 +27236,7 @@
       "contributors:R_kgDOQ6dTZg:7f537b834848fe9d9e942249a917abc9657aa950": 1788618902192,
       "contributors:R_kgDOQ6dTZg:ca0d859a197a3c7b1fd4db14a1cd87081d4c719d": 1788706529848,
       "contributors:R_kgDOQ6cmwQ:6996e809ac25d4e88447a75e549b42b85ce0b656": 1788706536356,
-      "traffic:R_kgDOURIkxg": 1796692509204,
+      "traffic:R_kgDOURIkxg": 1796771138642,
       "contributors:R_kgDOURIkxg:22baca02e621fe010bf0df3351cc953542f69e14": 1788801259127,
       "contributors:R_kgDOQ6dTZg:a8fae9ba57f0a502f6b1ab771d4e653377e01fac": 1788801259168,
       "contributors:R_kgDOQ6cmwQ:f699e54c177aa5e62f8ff19af943f32634dbb876": 1788801261291,
@@ -27181,7 +27259,7 @@
       "contributors:R_kgDOQ6dTZg:f4a1e0b3219e06cb34e88c2d6a2d195c969d05e2": 1789488882584,
       "contributors:R_kgDOQ6cmwQ:9c99aa6127962c15c34e7bf2e339c75c52a758cf": 1789488882718,
       "contributors:R_kgDOUQj3aw:881874354702b1d3e47313c91bcc991719cdb73a": 1789488883191,
-      "traffic:R_kgDOUdTiqQ": 1796692509104,
+      "traffic:R_kgDOUdTiqQ": 1796771138662,
       "contributors:R_kgDOP-Z6Pw:b28e3e88023f3e3330cb2a8553d028c44fa99191": 1789574861786,
       "contributors:R_kgDOUdTiqQ:b28e3e88023f3e3330cb2a8553d028c44fa99191": 1789574862034,
       "contributors:R_kgDOUQj3aw:0d22f2deba3b950b433285bacd49445829529f0a": 1789574863301,
@@ -27311,7 +27389,7 @@
       "contributors:R_kgDOQ6cmwQ:478766b42b4ff02f7d08438057217d3f04c26a3e": 1794767314705,
       "contributors:R_kgDOQ6cmwQ:5e91ed46f49526d25b9698a22e1ff596bb788644": 1794865099836,
       "contributors:R_kgDOQ6dTZg:3011b296888c2fad1233969d3fdf5e79dd97eb33": 1794865101185,
-      "traffic:R_kgDOVkBHTA": 1796692509308,
+      "traffic:R_kgDOVkBHTA": 1796771139152,
       "contributors:R_kgDOQ6cmwQ:2bca410aed77a76435eea91fb1b75d48d101d6a5": 1794947256319,
       "contributors:R_kgDOQ6dTZg:7dc9de90cfa31da563dff2af03b8e4e1c98621fa": 1794947256331,
       "contributors:R_kgDOVkBHTA:2f647a83fe51ef175802f54c29fcdb323ea0b653": 1794947259252,
@@ -27358,7 +27436,10 @@
       "contributors:R_kgDOQ6dTZg:1cdac1872fc1ad616452aed3f7181f64d6a09cf3": 1796586714105,
       "contributors:R_kgDOQ6cmwQ:c71deab5e214bb73f30a7cc174a40b861dd76442": 1796586716361,
       "contributors:R_kgDOQ6cmwQ:92bb3557bfb33bc220f85ae714e8fe84f5445ad9": 1796692508692,
-      "contributors:R_kgDOQ6dTZg:2ec74540b954f7966e81ba2b161d8b30118e7fb5": 1796692510128
+      "contributors:R_kgDOQ6dTZg:2ec74540b954f7966e81ba2b161d8b30118e7fb5": 1796692510128,
+      "contributors:R_kgDOQ6dTZg:6211bf1c4caeb6064a139b5a8569215d8b59e041": 1796771139398,
+      "contributors:R_kgDOQ6cmwQ:5b50aa9620826fef36362818b0a1bccf68d9508b": 1796771139501,
+      "contributors:R_kgDOUQj3aw:cd7ecfab4b92984f4bd6538d8b0b6bd803822baf": 1796771140334
     },
     "failures": {}
   }
