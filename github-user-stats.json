@@ -9,12 +9,12 @@
   "twitterUsername": null,
   "websiteUrl": null,
   "createdAt": "2018-09-26T13:23:19Z",
-  "repoViews": 44,
-  "linesOfCodeChanged": 666983,
-  "linesAdded": 456249,
-  "linesDeleted": 210734,
-  "commitCount": 1335,
-  "totalCommits": 1187,
+  "repoViews": 54,
+  "linesOfCodeChanged": 667509,
+  "linesAdded": 456555,
+  "linesDeleted": 210954,
+  "commitCount": 1337,
+  "totalCommits": 1188,
   "totalPullRequests": 16,
   "totalPullRequestReviews": 4,
   "codeByteTotal": 3319822,
@@ -118,14 +118,14 @@
   "repositoriesContributedTo": 4,
   "discussionsStarted": 0,
   "discussionsAnswered": 0,
-  "totalContributions": 3730,
+  "totalContributions": 3744,
   "contributionStats": {
     "longestStreak": 324,
-    "currentStreak": 22,
+    "currentStreak": 24,
     "mostActiveDay": "Tuesday",
-    "averagePerDay": 1.23,
-    "averagePerWeek": 8.63,
-    "averagePerMonth": 36.98,
+    "averagePerDay": 1.24,
+    "averagePerWeek": 8.66,
+    "averagePerMonth": 37.09,
     "monthlyBreakdown": [
       {
         "month": "2018-09",
@@ -525,7 +525,11 @@
       },
       {
         "month": "2026-12",
-        "contributions": 143
+        "contributions": 149
+      },
+      {
+        "month": "2027-01",
+        "contributions": 8
       }
     ],
     "yearlyBreakdown": [
@@ -563,7 +567,11 @@
       },
       {
         "year": "2026",
-        "contributions": 2507
+        "contributions": 2513
+      },
+      {
+        "year": "2027",
+        "contributions": 8
       }
     ],
     "peakDay": {
@@ -578,9 +586,9 @@
     "archivedRepos": 1,
     "forkedRepos": 2,
     "originalRepos": 16,
-    "activeRepos": 15,
+    "activeRepos": 1,
     "reposWithStars": 5,
-    "reposCreatedThisYear": 7,
+    "reposCreatedThisYear": 0,
     "averageStarsPerRepo": 9.5
   },
   "computedStats": {
@@ -590,75 +598,14 @@
     "archivedRepos": 1,
     "forkedRepos": 2,
     "originalRepos": 16,
-    "activeRepos": 15,
+    "activeRepos": 1,
     "reposWithStars": 5,
-    "reposCreatedThisYear": 7,
+    "reposCreatedThisYear": 0,
     "averageStarsPerRepo": 9.5,
     "languageCount": 15,
     "primaryLanguage": "Java",
-    "primaryLanguageThisYear": "Java",
-    "topLanguagesThisYear": [
-      {
-        "languageName": "Java",
-        "color": "#b07219",
-        "value": 1082645,
-        "percentage": 34.15
-      },
-      {
-        "languageName": "JavaScript",
-        "color": "#f1e05a",
-        "value": 805946,
-        "percentage": 25.42
-      },
-      {
-        "languageName": "Python",
-        "color": "#3572A5",
-        "value": 567095,
-        "percentage": 17.89
-      },
-      {
-        "languageName": "TypeScript",
-        "color": "#3178c6",
-        "value": 515056,
-        "percentage": 16.24
-      },
-      {
-        "languageName": "CSS",
-        "color": "#663399",
-        "value": 115482,
-        "percentage": 3.64
-      },
-      {
-        "languageName": "HTML",
-        "color": "#e34c26",
-        "value": 55810,
-        "percentage": 1.76
-      },
-      {
-        "languageName": "Shell",
-        "color": "#89e051",
-        "value": 13056,
-        "percentage": 0.41
-      },
-      {
-        "languageName": "Dockerfile",
-        "color": "#384d54",
-        "value": 4930,
-        "percentage": 0.16
-      },
-      {
-        "languageName": "C",
-        "color": "#555555",
-        "value": 3017,
-        "percentage": 0.1
-      },
-      {
-        "languageName": "Jupyter Notebook",
-        "color": "#DA5B0B",
-        "value": 2766,
-        "percentage": 0.09
-      }
-    ],
+    "primaryLanguageThisYear": null,
+    "topLanguagesThisYear": [],
     "totalTopics": 23,
     "topTopics": [
       {
@@ -767,23 +714,23 @@
       "obsidian",
       "python"
     ],
-    "contributionsThisYear": 2507,
-    "contributionsLastYear": 1222,
-    "yearOverYearGrowth": 105.16,
+    "contributionsThisYear": 8,
+    "contributionsLastYear": 2513,
+    "yearOverYearGrowth": -99.68,
     "mostProductiveMonth": {
       "month": "2026-04",
       "contributions": 451
     }
   },
   "contributionsCollection": {
-    "totalCommitContributions": 1187,
-    "restrictedContributionsCount": 2509,
+    "totalCommitContributions": 1188,
+    "restrictedContributionsCount": 2522,
     "totalIssueContributions": 12,
     "totalRepositoryContributions": 9,
     "totalPullRequestContributions": 7,
     "totalPullRequestReviewContributions": 4,
     "contributionCalendar": {
-      "totalContributions": 3730,
+      "totalContributions": 3744,
       "weeks": [
         {
           "contributionDays": [
@@ -14636,12 +14583,24 @@
               "date": "2026-12-29"
             },
             {
-              "contributionCount": 1,
+              "contributionCount": 6,
               "date": "2026-12-30"
             },
             {
-              "contributionCount": 2,
+              "contributionCount": 3,
               "date": "2026-12-31"
+            },
+            {
+              "contributionCount": 4,
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 4,
+              "date": "2027-01-01"
             }
           ]
         }
@@ -14774,9 +14733,9 @@
   ],
   "closedIssues": 10,
   "openIssues": 2,
-  "fetchedAt": 1798745418570,
+  "fetchedAt": 1798831616141,
   "schemaVersion": 2,
-  "generatedAt": "2026-12-31T19:30:18.570Z",
+  "generatedAt": "2027-01-01T19:26:56.141Z",
   "profile": {
     "name": "",
     "login": "Serkyo",
@@ -14792,15 +14751,15 @@
     "following": 2
   },
   "profileContributions": {
-    "totalContributions": 3730,
-    "totalCommitContributions": 1187,
-    "restrictedContributionsCount": 2509,
+    "totalContributions": 3744,
+    "totalCommitContributions": 1188,
+    "restrictedContributionsCount": 2522,
     "totalIssueContributions": 12,
     "totalRepositoryContributions": 9,
     "totalPullRequestContributions": 7,
     "totalPullRequestReviewContributions": 4,
     "contributionCalendar": {
-      "totalContributions": 3730,
+      "totalContributions": 3744,
       "weeks": [
         {
           "contributionDays": [
@@ -28653,12 +28612,24 @@
               "date": "2026-12-29"
             },
             {
-              "contributionCount": 1,
+              "contributionCount": 6,
               "date": "2026-12-30"
             },
             {
-              "contributionCount": 2,
+              "contributionCount": 3,
               "date": "2026-12-31"
+            },
+            {
+              "contributionCount": 4,
+              "date": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "contributionCount": 4,
+              "date": "2027-01-01"
             }
           ]
         }
@@ -28666,11 +28637,11 @@
     },
     "stats": {
       "longestStreak": 324,
-      "currentStreak": 22,
+      "currentStreak": 24,
       "mostActiveDay": "Tuesday",
-      "averagePerDay": 1.23,
-      "averagePerWeek": 8.63,
-      "averagePerMonth": 36.98,
+      "averagePerDay": 1.24,
+      "averagePerWeek": 8.66,
+      "averagePerMonth": 37.09,
       "monthlyBreakdown": [
         {
           "month": "2018-09",
@@ -29070,7 +29041,11 @@
         },
         {
           "month": "2026-12",
-          "contributions": 143
+          "contributions": 149
+        },
+        {
+          "month": "2027-01",
+          "contributions": 8
         }
       ],
       "yearlyBreakdown": [
@@ -29108,7 +29083,11 @@
         },
         {
           "year": "2026",
-          "contributions": 2507
+          "contributions": 2513
+        },
+        {
+          "year": "2027",
+          "contributions": 8
         }
       ],
       "peakDay": {
@@ -29254,7 +29233,7 @@
         "nameWithOwner": "Serkyo/stats",
         "owner": "Serkyo",
         "counts": {
-          "commits": 349,
+          "commits": 350,
           "issues": 0,
           "pullRequests": 0,
           "pullRequestReviews": 0,
@@ -29314,7 +29293,8 @@
       "complete": true,
       "yearsFetched": [
         "2025",
-        "2026"
+        "2026",
+        "2027"
       ],
       "yearsFromCache": [
         "2018",
@@ -29406,7 +29386,7 @@
         "pullRequestReviews": 2,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOVkBHTA",
@@ -29469,7 +29449,7 @@
         "pullRequestReviews": 1,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOLzGKkQ",
@@ -29561,7 +29541,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745405311
+      "metadataFetchedAt": 1798831602010
     },
     {
       "id": "R_kgDOUdTiqQ",
@@ -29598,7 +29578,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOQE2BWw",
@@ -29652,7 +29632,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOOyXo0A",
@@ -29702,7 +29682,7 @@
         "pullRequestReviews": 1,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOQ6dTZg",
@@ -29719,8 +29699,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2026-01-15T14:57:54Z",
       "updatedAt": "2026-11-12T05:50:45Z",
-      "pushedAt": "2026-12-31T05:04:03Z",
-      "defaultBranchOid": "6d027e9045a15e3b6f1c726dd118b5b8e558f8b9",
+      "pushedAt": "2027-01-01T05:27:25Z",
+      "defaultBranchOid": "a107070954f889e39741dd47b1aab29246386f22",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -29739,7 +29719,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOURIkxg",
@@ -29819,7 +29799,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOQ0EZIA",
@@ -29875,7 +29855,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOQfbmwQ",
@@ -29912,7 +29892,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOQg-NeQ",
@@ -29956,7 +29936,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOQ6cmwQ",
@@ -29973,8 +29953,8 @@
       "viewerPermission": "ADMIN",
       "createdAt": "2026-01-15T14:41:12Z",
       "updatedAt": "2026-11-11T19:14:38Z",
-      "pushedAt": "2026-12-30T23:20:21Z",
-      "defaultBranchOid": "3002acc0d54492c78b41a7769d15866b8fcaeee1",
+      "pushedAt": "2026-12-31T19:30:20Z",
+      "defaultBranchOid": "d18bac2b06bf24d3dcc45bf30afbdd40774b0ba2",
       "stars": 0,
       "forks": 0,
       "primaryLanguage": null,
@@ -29987,13 +29967,13 @@
         "owned"
       ],
       "contributionCounts": {
-        "commits": 349,
+        "commits": 350,
         "issues": 0,
         "pullRequests": 0,
         "pullRequestReviews": 0,
         "repositoryCreations": 1
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOP-Z6Pw",
@@ -30030,7 +30010,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745406391
+      "metadataFetchedAt": 1798831603214
     },
     {
       "id": "R_kgDOUQj3aw",
@@ -30172,7 +30152,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745405311
+      "metadataFetchedAt": 1798831602010
     },
     {
       "id": "R_kgDOLyVe5w",
@@ -30215,7 +30195,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745405311
+      "metadataFetchedAt": 1798831602010
     },
     {
       "id": "R_kgDOMiQ7SQ",
@@ -30251,7 +30231,7 @@
         "pullRequestReviews": 0,
         "repositoryCreations": 0
       },
-      "metadataFetchedAt": 1798745405311
+      "metadataFetchedAt": 1798831602010
     }
   ],
   "repoMetrics": {
@@ -30433,16 +30413,16 @@
       }
     ],
     "contributorStats": {
-      "totalCommits": 1335,
-      "linesAdded": 456249,
-      "linesDeleted": 210734,
-      "linesOfCodeChanged": 666983,
+      "totalCommits": 1337,
+      "linesAdded": 456555,
+      "linesDeleted": 210954,
+      "linesOfCodeChanged": 667509,
       "reposCompleted": 18,
       "reposPending": 0,
       "reposFailed": 0
     },
     "traffic": {
-      "repoViews": 44,
+      "repoViews": 54,
       "repoViewUniques": 10,
       "reposCompleted": 12,
       "reposPending": 0,
@@ -30455,9 +30435,9 @@
       "archivedRepos": 1,
       "forkedRepos": 2,
       "originalRepos": 16,
-      "activeRepos": 15,
+      "activeRepos": 1,
       "reposWithStars": 5,
-      "reposCreatedThisYear": 7,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 9.5
     },
     "computedStats": {
@@ -30467,75 +30447,14 @@
       "archivedRepos": 1,
       "forkedRepos": 2,
       "originalRepos": 16,
-      "activeRepos": 15,
+      "activeRepos": 1,
       "reposWithStars": 5,
-      "reposCreatedThisYear": 7,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 9.5,
       "languageCount": 15,
       "primaryLanguage": "Java",
-      "primaryLanguageThisYear": "Java",
-      "topLanguagesThisYear": [
-        {
-          "languageName": "Java",
-          "color": "#b07219",
-          "value": 1082645,
-          "percentage": 34.15
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 805946,
-          "percentage": 25.42
-        },
-        {
-          "languageName": "Python",
-          "color": "#3572A5",
-          "value": 567095,
-          "percentage": 17.89
-        },
-        {
-          "languageName": "TypeScript",
-          "color": "#3178c6",
-          "value": 515056,
-          "percentage": 16.24
-        },
-        {
-          "languageName": "CSS",
-          "color": "#663399",
-          "value": 115482,
-          "percentage": 3.64
-        },
-        {
-          "languageName": "HTML",
-          "color": "#e34c26",
-          "value": 55810,
-          "percentage": 1.76
-        },
-        {
-          "languageName": "Shell",
-          "color": "#89e051",
-          "value": 13056,
-          "percentage": 0.41
-        },
-        {
-          "languageName": "Dockerfile",
-          "color": "#384d54",
-          "value": 4930,
-          "percentage": 0.16
-        },
-        {
-          "languageName": "C",
-          "color": "#555555",
-          "value": 3017,
-          "percentage": 0.1
-        },
-        {
-          "languageName": "Jupyter Notebook",
-          "color": "#DA5B0B",
-          "value": 2766,
-          "percentage": 0.09
-        }
-      ],
+      "primaryLanguageThisYear": null,
+      "topLanguagesThisYear": [],
       "totalTopics": 23,
       "topTopics": [
         {
@@ -30644,9 +30563,9 @@
         "obsidian",
         "python"
       ],
-      "contributionsThisYear": 2507,
-      "contributionsLastYear": 1222,
-      "yearOverYearGrowth": 105.16,
+      "contributionsThisYear": 8,
+      "contributionsLastYear": 2513,
+      "yearOverYearGrowth": -99.68,
       "mostProductiveMonth": {
         "month": "2026-04",
         "contributions": 451
@@ -30657,8 +30576,8 @@
     "readmeSummary": {
       "name": "",
       "username": "Serkyo",
-      "totalContributions": 3730,
-      "currentStreak": 22,
+      "totalContributions": 3744,
+      "currentStreak": 24,
       "longestStreak": 324,
       "topLanguages": [
         {
@@ -30694,8 +30613,8 @@
       ],
       "starsReceived": 0,
       "forksReceived": 2,
-      "activeRepos": 15,
-      "refreshedAt": "2026-12-31T19:30:18.570Z",
+      "activeRepos": 1,
+      "refreshedAt": "2027-01-01T19:26:56.141Z",
       "complete": true
     },
     "cards": [
@@ -30707,7 +30626,7 @@
       {
         "id": "current-streak",
         "label": "Current streak",
-        "value": "22 days"
+        "value": "24 days"
       },
       {
         "id": "languages",
@@ -30761,7 +30680,11 @@
       },
       {
         "period": "2026",
-        "contributions": 2507
+        "contributions": 2513
+      },
+      {
+        "period": "2027",
+        "contributions": 8
       }
     ],
     "highlights": [
@@ -30802,7 +30725,7 @@
           "id": "repositories",
           "title": "Repository footprint",
           "metric": 18,
-          "supportingText": "15 active this year"
+          "supportingText": "1 active this year"
         },
         {
           "id": "languages",
@@ -30821,16 +30744,16 @@
     "redactedOptionalMetrics": 0
   },
   "collectionStatus": {
-    "startedAt": 1798745403975,
-    "finishedAt": 1798745418570,
-    "durationMs": 14595,
+    "startedAt": 1798831600648,
+    "finishedAt": 1798831616141,
+    "durationMs": 15493,
     "coreComplete": true,
     "complete": true,
     "cache": {
       "stablePath": ".github-profile-stats/cache.json",
       "volatilePath": ".github-profile-stats/volatile-cache.json",
       "contributionYearsFromCache": 7,
-      "contributionYearsFetched": 2,
+      "contributionYearsFetched": 3,
       "repositoriesFromCache": 13,
       "repositoriesFetched": 16
     },
@@ -30844,15 +30767,15 @@
     "rateLimit": {
       "graphql": {
         "limit": 5000,
-        "remaining": 4999,
-        "used": 1,
-        "resetAt": "2026-12-31T20:30:12Z"
+        "remaining": 4998,
+        "used": 2,
+        "resetAt": "2027-01-01T20:26:42Z"
       },
       "rest": {
         "limit": 5000,
-        "remaining": 4983,
-        "used": 17,
-        "resetAt": "2026-12-31T20:30:14.000Z"
+        "remaining": 4984,
+        "used": 16,
+        "resetAt": "2027-01-01T20:26:52.000Z"
       }
     },
     "warnings": [],
@@ -30869,12 +30792,12 @@
     "twitterUsername": null,
     "websiteUrl": null,
     "createdAt": "2018-09-26T13:23:19Z",
-    "repoViews": 44,
-    "linesOfCodeChanged": 666983,
-    "linesAdded": 456249,
-    "linesDeleted": 210734,
-    "commitCount": 1335,
-    "totalCommits": 1187,
+    "repoViews": 54,
+    "linesOfCodeChanged": 667509,
+    "linesAdded": 456555,
+    "linesDeleted": 210954,
+    "commitCount": 1337,
+    "totalCommits": 1188,
     "totalPullRequests": 16,
     "totalPullRequestReviews": 4,
     "codeByteTotal": 3319822,
@@ -30978,14 +30901,14 @@
     "repositoriesContributedTo": 4,
     "discussionsStarted": 0,
     "discussionsAnswered": 0,
-    "totalContributions": 3730,
+    "totalContributions": 3744,
     "contributionStats": {
       "longestStreak": 324,
-      "currentStreak": 22,
+      "currentStreak": 24,
       "mostActiveDay": "Tuesday",
-      "averagePerDay": 1.23,
-      "averagePerWeek": 8.63,
-      "averagePerMonth": 36.98,
+      "averagePerDay": 1.24,
+      "averagePerWeek": 8.66,
+      "averagePerMonth": 37.09,
       "monthlyBreakdown": [
         {
           "month": "2018-09",
@@ -31385,7 +31308,11 @@
         },
         {
           "month": "2026-12",
-          "contributions": 143
+          "contributions": 149
+        },
+        {
+          "month": "2027-01",
+          "contributions": 8
         }
       ],
       "yearlyBreakdown": [
@@ -31423,7 +31350,11 @@
         },
         {
           "year": "2026",
-          "contributions": 2507
+          "contributions": 2513
+        },
+        {
+          "year": "2027",
+          "contributions": 8
         }
       ],
       "peakDay": {
@@ -31438,9 +31369,9 @@
       "archivedRepos": 1,
       "forkedRepos": 2,
       "originalRepos": 16,
-      "activeRepos": 15,
+      "activeRepos": 1,
       "reposWithStars": 5,
-      "reposCreatedThisYear": 7,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 9.5
     },
     "computedStats": {
@@ -31450,75 +31381,14 @@
       "archivedRepos": 1,
       "forkedRepos": 2,
       "originalRepos": 16,
-      "activeRepos": 15,
+      "activeRepos": 1,
       "reposWithStars": 5,
-      "reposCreatedThisYear": 7,
+      "reposCreatedThisYear": 0,
       "averageStarsPerRepo": 9.5,
       "languageCount": 15,
       "primaryLanguage": "Java",
-      "primaryLanguageThisYear": "Java",
-      "topLanguagesThisYear": [
-        {
-          "languageName": "Java",
-          "color": "#b07219",
-          "value": 1082645,
-          "percentage": 34.15
-        },
-        {
-          "languageName": "JavaScript",
-          "color": "#f1e05a",
-          "value": 805946,
-          "percentage": 25.42
-        },
-        {
-          "languageName": "Python",
-          "color": "#3572A5",
-          "value": 567095,
-          "percentage": 17.89
-        },
-        {
-          "languageName": "TypeScript",
-          "color": "#3178c6",
-          "value": 515056,
-          "percentage": 16.24
-        },
-        {
-          "languageName": "CSS",
-          "color": "#663399",
-          "value": 115482,
-          "percentage": 3.64
-        },
-        {
-          "languageName": "HTML",
-          "color": "#e34c26",
-          "value": 55810,
-          "percentage": 1.76
-        },
-        {
-          "languageName": "Shell",
-          "color": "#89e051",
-          "value": 13056,
-          "percentage": 0.41
-        },
-        {
-          "languageName": "Dockerfile",
-          "color": "#384d54",
-          "value": 4930,
-          "percentage": 0.16
-        },
-        {
-          "languageName": "C",
-          "color": "#555555",
-          "value": 3017,
-          "percentage": 0.1
-        },
-        {
-          "languageName": "Jupyter Notebook",
-          "color": "#DA5B0B",
-          "value": 2766,
-          "percentage": 0.09
-        }
-      ],
+      "primaryLanguageThisYear": null,
+      "topLanguagesThisYear": [],
       "totalTopics": 23,
       "topTopics": [
         {
@@ -31627,23 +31497,23 @@
         "obsidian",
         "python"
       ],
-      "contributionsThisYear": 2507,
-      "contributionsLastYear": 1222,
-      "yearOverYearGrowth": 105.16,
+      "contributionsThisYear": 8,
+      "contributionsLastYear": 2513,
+      "yearOverYearGrowth": -99.68,
       "mostProductiveMonth": {
         "month": "2026-04",
         "contributions": 451
       }
     },
     "contributionsCollection": {
-      "totalCommitContributions": 1187,
-      "restrictedContributionsCount": 2509,
+      "totalCommitContributions": 1188,
+      "restrictedContributionsCount": 2522,
       "totalIssueContributions": 12,
       "totalRepositoryContributions": 9,
       "totalPullRequestContributions": 7,
       "totalPullRequestReviewContributions": 4,
       "contributionCalendar": {
-        "totalContributions": 3730,
+        "totalContributions": 3744,
         "weeks": [
           {
             "contributionDays": [
@@ -45496,12 +45366,24 @@
                 "date": "2026-12-29"
               },
               {
-                "contributionCount": 1,
+                "contributionCount": 6,
                 "date": "2026-12-30"
               },
               {
-                "contributionCount": 2,
+                "contributionCount": 3,
                 "date": "2026-12-31"
+              },
+              {
+                "contributionCount": 4,
+                "date": "2027-01-01"
+              }
+            ]
+          },
+          {
+            "contributionDays": [
+              {
+                "contributionCount": 4,
+                "date": "2027-01-01"
               }
             ]
           }
@@ -45634,6 +45516,6 @@
     ],
     "closedIssues": 10,
     "openIssues": 2,
-    "fetchedAt": 1798745418570
+    "fetchedAt": 1798831616141
   }
 }
